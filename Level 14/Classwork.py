@@ -1,63 +1,83 @@
 
-num=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
-sum=0
 
-for i in num :
-    sum += num ** 2
-print ("Sum of squares are", sum) 
+num = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+total = 0
 
-num=[3, 7, 12, 5, 22, 9, 11, 4, 21, 13, 16]
+for i in num:
+    total += i ** 2
+
+print("Sum of squares is", total)
+
+
+# 2. Sum of even and odd numbers
+
+num = [3, 7, 12, 5, 22, 9, 11, 4, 21, 13, 16]
+
 even_sum = 0
-odd_suum= 0
-for i in num :
-    if num % 2 == 0 :
-        even_sum += 0
+odd_sum = 0
+
+for i in num:
+    if i % 2 == 0:
+        even_sum += i
     else:
-        odd_suum += 0
-print ("even number's are", even_sum)
-print ("odd numbe's are", odd_suum)
+        odd_sum += i
+
+print("Even numbers sum:", even_sum)
+print("Odd numbers sum:", odd_sum)
 
 
-count = int(input("enter your  num"))
+
+
+count = int(input("Enter your number: "))
 
 number = []
-for i in range(count) :
-    num=int(input(f"Enter {i + 1}-num"))
+
+for i in range(count):
+    num = int(input(f"Enter {i + 1} number: "))
     number.append(num)
-print("your numbers are", num)
+
+print("Your numbers are:", number)
 
 maximum = number[0]
 minimum = number[0]
 
 for i in range(1, count):
     if number[i] > maximum:
-        max = number[i]
+        maximum = number[i]
 
     if number[i] < minimum:
-        min = number[i]
-        
-print("Maximum", max)
-print("Minimum", min)
+        minimum = number[i]
+
+print("Maximum:", maximum)
+print("Minimum:", minimum)
 
 
-# nn= 0
-# n = int(input("enter student's number"))
-# score = []
 
-# for i in range(n) :
-#     while True:
-#         score = int(input("input student's score"1))
-#         if 0 <= score <=100 :
-#             score.append(score)
-#         else :
-#             print("ERROR! enter score from 1 to 100")
-#         continue 
-# nn = score.append / score
+n = int(input("Enter student's number: "))
+scores = []
 
-# passed =0
-# failed = 0
-# for score.append in score :
-#     if score > 60 :
-#         passed += 1
-#     elif score < 60 :
-#         failed +=1
+for i in range(n):
+    while True:
+        score = int(input(f"Input student's {i + 1} score: "))
+
+        if 0 <= score <= 100:
+            scores.append(score)
+            break
+        else:
+            print("ERROR! Enter score from 0 to 100")
+
+passed = 0
+failed = 0
+
+for score in scores:
+    if score >= 60:
+        passed += 1
+    else:
+        failed += 1
+
+average = sum(scores) / len(scores)
+
+print("Scores:", scores)
+print("Passed:", passed)
+print("Failed:", failed)
+print("Average score:", average)
